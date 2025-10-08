@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "177006259867",
+    "project_id": "trading-bot-mobile",
+    "storage_bucket": "trading-bot-mobile.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:177006259867:android:99a821f2c67d4f066a603e",
+        "android_client_info": {
+          "package_name": "com.example.trading_mobile_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDlRf4cGZhAHwo1f_zPM-HYnCJ1o5IEdnw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

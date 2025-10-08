@@ -1,0 +1,3 @@
+# This is a placeholder for the notification sound file
+# In a real implementation, you would add an actual .ogg sound file here
+# For now, the app will use the default system notification sound

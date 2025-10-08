@@ -1,0 +1,90 @@
+Trading Bot Mobile App - Installation Package
+===============================================
+
+📱 APP INFORMATION
+------------------
+App Name: Trading Bot Mobile App
+Package Name: com.example.trading_mobile_app
+Version: 1.0.0
+Build Type: Release
+Target SDK: 34
+Min SDK: 26 (Android 8.0)
+File Size: 45.5 MB
+Build Date: September 29, 2025
+
+🔧 TECHNICAL DETAILS
+--------------------
+Flutter Version: 3.24.0
+Dart Version: 3.5.0
+Gradle Version: 8.0
+Kotlin Version: 1.9.0
+Java Version: 11
+
+📦 INCLUDED FILES
+-----------------
+1. TradingBotMobileApp.apk - Main application file
+2. google-services.json - Firebase configuration
+3. INSTALLATION_GUIDE.md - Complete setup instructions
+4. APP_INFO.txt - This file
+
+🚀 FEATURES
+-----------
+✅ Real-time trading signal monitoring
+✅ Push notifications via Firebase FCM
+✅ Local signal storage and history
+✅ Watchlist management (BTC, ETH, custom coins)
+✅ Performance analytics and PnL tracking
+✅ Material Design 3 UI
+✅ Offline signal storage
+✅ Background notification handling
+
+🔔 NOTIFICATION SYSTEM
+----------------------
+- Firebase Cloud Messaging (FCM) integration
+- Local notification display
+- Signal storage and management
+- Topic subscription support
+- Real-time UI updates
+
+📊 SUPPORTED COINS
+------------------
+- Bitcoin (BTC)
+- Ethereum (ETH)
+- Custom coins (via Add Coin feature)
+
+🎯 TARGET USERS
+---------------
+- Crypto traders
+- Trading bot users
+- Signal followers
+- Performance trackers
+
+📱 COMPATIBILITY
+----------------
+- Android 8.0+ (API Level 26+)
+- ARM64, ARMv7, x86_64 architectures
+- 2GB+ RAM recommended
+- 100MB+ storage required
+
+🔒 SECURITY
+-----------
+- Firebase authentication
+- Secure FCM token handling
+- Local data encryption
+- No sensitive data logging
+
+📞 SUPPORT
+----------
+For technical support or issues:
+1. Check INSTALLATION_GUIDE.md
+2. Verify device compatibility
+3. Check app permissions
+4. Restart app if needed
+
+🎉 READY FOR INSTALLATION!
+--------------------------
+This package contains everything needed to install and run
+the Trading Bot Mobile App on your Android device.
+
+Follow the INSTALLATION_GUIDE.md for step-by-step instructions.
+

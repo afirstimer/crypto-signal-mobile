@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Firebase Configuration -->
+    <string name="default_web_client_id">177006259867</string>
+    <string name="firebase_database_url">https://trading-bot-mobile-default-rtdb.firebaseio.com</string>
+    <string name="gcm_defaultSenderId">177006259867</string>
+    <string name="google_api_key">AIzaSyDlRf4cGZhAHwo1f_zPM-HYnCJ1o5IEdnw</string>
+    <string name="google_app_id">1:177006259867:android:99a821f2c67d4f066a603e</string>
+    <string name="google_crash_reporting_api_key">AIzaSyDlRf4cGZhAHwo1f_zPM-HYnCJ1o5IEdnw</string>
+    <string name="google_storage_bucket">trading-bot-mobile.firebasestorage.app</string>
+    <string name="project_id">trading-bot-mobile</string>
+</resources>
